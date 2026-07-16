@@ -7,6 +7,9 @@ Home-base repo for my 12-week AI engineering track at Helwan Career Center.
 - Called a public REST API
 - Ran a Hugging Face sentiment-analysis pipeline
 
+## Results
+Successfully called a public API and ran sentiment analysis on 10 sample sentences using Hugging Face transformers.
+
 ## How to run
 1. `python -m venv venv`
 2. `venv\Scripts\Activate`
